@@ -21,14 +21,11 @@ Množstvo na cca 2 plechy.
 - nasekané orechy 
 
 # Postup:
-V jednej miske zmiešame suché ingredience.
-
-Urobíme si ľanové “vajíčko”, zmiešame rozmixované ľanové semiačko s vodou v pomere 1:3 a necháme odstáť 10 min.
-Nalejeme dokopy mokré ingredience a poriadne zamiešame, tak aby sa cukor roztopil (hlavne v prípade kryštálového)
-
-Zmiešame mokré a suché ingrediencie dokopy, a spracujeme cesto . 
-Do cesta primiešame zvyšné ingredience - čokoládu, orechy, brusnice a necháme ho odstáť 10-15 minút v izbovej teplote .
-
-Naberáme rovnomerné množstvo cesta a tvarujeme guľky, tie na plechu rozplácneme vidličkou alebo rukou.
-
-Trúbu nastavíme na 170 stupňov pri teplovzdušnom režime a necháme piecť cca 8-12 minút.
+1. V jednej miske zmiešame suché ingredience.
+2. Urobíme si ľanové “vajíčko”, zmiešame rozmixované ľanové semiačko s vodou v pomere 1:3 a necháme odstáť 10 min.
+(Ak nemáme ľan, môžeme použiť rozmixovaný banán)
+3. Nalejeme dokopy mokré ingredience a poriadne zamiešame, tak aby sa cukor roztopil (hlavne v prípade kryštálového)
+4. Zmiešame mokré a suché ingrediencie dokopy, a spracujeme cesto . 
+5. Do cesta primiešame zvyšné ingredience - čokoládu, orechy, brusnice a necháme ho odstáť 10-15 minút v izbovej teplote .
+6. Naberáme rovnomerné množstvo cesta a tvarujeme guľky, tie na plechu rozplácneme vidličkou alebo rukou.
+7. Trúbu nastavíme na 170 stupňov pri teplovzdušnom režime a necháme piecť cca 8-12 minút.
