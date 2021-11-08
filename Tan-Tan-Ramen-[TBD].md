@@ -1,3 +1,8 @@
+## Obloha
+
+- natenko nakrájané tofu 
+- kukurica
+
 ## Omáčka (1 porcia)
 
 - 1 PL tahini
