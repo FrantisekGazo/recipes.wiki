@@ -2,6 +2,7 @@
 
 - natenko nakrájané tofu 
 - kukurica
+- bok choy alebo ina zelená listová zelenina
 
 ## Omáčka (1 porcia)
 
